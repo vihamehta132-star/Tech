@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pearls_icon_background">#24170F</color>
+    <string name="app_name">Pearls</string>
+    <style name="Theme.PearlsApp" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
